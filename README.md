@@ -1,1 +1,3 @@
 # startups
+
+https://discord.com/channels/1390059453579006022/1405721468930621540
